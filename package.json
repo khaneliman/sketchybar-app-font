@@ -2,7 +2,11 @@
   "type": "module",
   "name": "sketchybar-app-font",
   "version": "2.0.62",
+  "packageManager": "pnpm@11.5.2",
   "description": "App font for sketchybar, bootstrapped using SVGs from simple-bar",
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "validate": "node ./validate.js",
     "build": "node ./build.js",
